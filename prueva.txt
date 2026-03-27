@@ -1,0 +1,12 @@
+// Prueba de IF con AND logico
+if (a && b) {
+  c = 1;
+}
+
+/* Prueba de IF-ELSE 
+   con comparacion */
+if (x > 5) {
+  y = x + 2;
+} else {
+  y = 0;
+}
